@@ -16,7 +16,7 @@ export default function CategoriesSection() {
         <section className="relative w-full overflow-hidden mb-10">
             {/* Top Green Bar */}
             <div className="bg-[#4b6b21] h-[200px] w-full flex items-center justify-center">
-                <h2 className="text-white text-3xl md:text-5xl font-serif italic font-bold">
+                <h2 className="text-white text-3xl md:text-5xl font-serif italic font-bold text-center px-4">
                     Our Popular Categories
                 </h2>
             </div>

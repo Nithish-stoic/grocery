@@ -34,25 +34,25 @@ export default function PromotionalBanners() {
                     {banners.map((banner) => (
                         <div
                             key={banner.id}
-                            className={`${banner.bgColor} rounded-3xl p-8 flex items-center justify-between min-h-[250px] relative overflow-hidden group hover:shadow-xl transition-shadow duration-300`}
+                            className={`${banner.bgColor} rounded-3xl p-6 sm:p-8 flex items-center justify-between min-h-[220px] sm:min-h-[250px] relative overflow-hidden group hover:shadow-xl transition-shadow duration-300`}
                         >
-                            <div className="flex-1 z-10">
-                                <h3 className="text-2xl md:text-2xl lg:text-3xl font-extrabold text-[#2d2e2e] leading-tight mb-6 max-w-[200px]">
+                            <div className="flex-1 z-10 w-3/5">
+                                <h3 className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-[#2d2e2e] leading-tight mb-4 sm:mb-6 max-w-[180px] sm:max-w-[200px]">
                                     {banner.title}
                                 </h3>
                                 <button
-                                    className={`${banner.btnColor} text-white px-6 py-2.5 rounded-lg font-bold text-sm hover:opacity-90 transition-opacity whitespace-nowrap`}
+                                    className={`${banner.btnColor} text-white px-5 sm:px-6 py-2 sm:py-2.5 rounded-lg font-bold text-xs sm:text-sm hover:opacity-90 transition-opacity whitespace-nowrap`}
                                 >
                                     Shop Now →
                                 </button>
                             </div>
-                            <div className="flex-1 relative h-40 w-full group-hover:scale-105 transition-transform duration-500 flex items-center justify-end">
+                            <div className="flex-1 relative h-32 sm:h-40 w-2/5 group-hover:scale-105 transition-transform duration-500 flex items-center justify-end">
                                 <Image
                                     src={banner.image}
                                     alt={banner.title}
                                     width={200}
                                     height={200}
-                                    className="object-contain"
+                                    className="object-contain max-h-full"
                                 />
                             </div>
                         </div>
